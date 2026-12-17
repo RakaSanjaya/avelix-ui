@@ -1,0 +1,135 @@
+:root,
+.light,
+[data-theme='light'] {
+	color-scheme: light;
+
+	/* Base Canvas & Text */
+	--avelix-background: #ffffff;
+	--avelix-foreground: #11181c;
+	--avelix-divider: rgba(17, 17, 17, 0.15);
+	--avelix-focus: #006fee;
+	--avelix-overlay: #000000;
+
+	/* Layered Surfaces (AvelixUI v2 content1-4 + v3 aliases) */
+	--avelix-content1: #ffffff;
+	--avelix-content1-foreground: #11181c;
+	--avelix-content2: #f4f4f5;
+	--avelix-content2-foreground: #27272a;
+	--avelix-content3: #e4e4e7;
+	--avelix-content3-foreground: #3f3f46;
+	--avelix-content4: #d4d4d8;
+	--avelix-content4-foreground: #52525b;
+	--avelix-field-background: #f4f4f5;
+
+	/* Default (Zinc Neutral) */
+	--avelix-default-50: #fafafa;
+	--avelix-default-100: #f4f4f5;
+	--avelix-default-200: #e4e4e7;
+	--avelix-default-300: #d4d4d8;
+	--avelix-default-400: #a1a1aa;
+	--avelix-default-500: #71717a;
+	--avelix-default-600: #52525b;
+	--avelix-default-700: #3f3f46;
+	--avelix-default-800: #27272a;
+	--avelix-default-900: #18181b;
+	--avelix-default: #d4d4d8;
+	--avelix-default-foreground: #000000;
+
+	/* Primary (AvelixUI Electric Blue) */
+	--avelix-primary-50: #e6f1fe;
+	--avelix-primary-100: #cce3fd;
+	--avelix-primary-200: #99c7fb;
+	--avelix-primary-300: #66aaf9;
+	--avelix-primary-400: #338ef7;
+	--avelix-primary-500: #006fee;
+	--avelix-primary-600: #005bc4;
+	--avelix-primary-700: #004493;
+	--avelix-primary-800: #002e62;
+	--avelix-primary-900: #001731;
+	--avelix-primary: #006fee;
+	--avelix-primary-foreground: #ffffff;
+
+	/* Secondary (AvelixUI Royal Purple) */
+	--avelix-secondary-50: #f2eafa;
+	--avelix-secondary-100: #e4d4f4;
+	--avelix-secondary-200: #c9a9e9;
+	--avelix-secondary-300: #ae7ede;
+	--avelix-secondary-400: #9353d3;
+	--avelix-secondary-500: #7828c8;
+	--avelix-secondary-600: #6020a0;
+	--avelix-secondary-700: #481878;
+	--avelix-secondary-800: #301050;
+	--avelix-secondary-900: #180828;
+	--avelix-secondary: #7828c8;
+	--avelix-secondary-foreground: #ffffff;
+
+	/* Success (AvelixUI Emerald) */
+	--avelix-success-50: #e8faf0;
+	--avelix-success-100: #d1f4e0;
+	--avelix-success-200: #a2e9c1;
+	--avelix-success-300: #74dfa2;
+	--avelix-success-400: #45d483;
+	--avelix-success-500: #17c964;
+	--avelix-success-600: #12a150;
+	--avelix-success-700: #0e793c;
+	--avelix-success-800: #095028;
+	--avelix-success-900: #052814;
+	--avelix-success: #17c964;
+	--avelix-success-foreground: #000000;
+
+	/* Warning (AvelixUI Amber) */
+	--avelix-warning-50: #fefce8;
+	--avelix-warning-100: #fdedd3;
+	--avelix-warning-200: #fbdba7;
+	--avelix-warning-300: #f9c97c;
+	--avelix-warning-400: #f7b750;
+	--avelix-warning-500: #f5a524;
+	--avelix-warning-600: #c4841d;
+	--avelix-warning-700: #936316;
+	--avelix-warning-800: #62420e;
+	--avelix-warning-900: #312107;
+	--avelix-warning: #f5a524;
+	--avelix-warning-foreground: #000000;
+
+	/* Danger (AvelixUI Crimson Rose) */
+	--avelix-danger-50: #fee7ef;
+	--avelix-danger-100: #fdd0df;
+	--avelix-danger-200: #faa0bf;
+	--avelix-danger-300: #f871a0;
+	--avelix-danger-400: #f54180;
+	--avelix-danger-500: #f31260;
+	--avelix-danger-600: #c20e4d;
+	--avelix-danger-700: #920b3a;
+	--avelix-danger-800: #610726;
+	--avelix-danger-900: #310413;
+	--avelix-danger: #f31260;
+	--avelix-danger-foreground: #ffffff;
+
+	/* Layout Tokens */
+	--avelix-spacing-unit: 4px;
+	--avelix-disabled-opacity: 0.5;
+	--avelix-hover-opacity: 0.8;
+	--avelix-divider-weight: 1px;
+
+	--avelix-radius-small: 8px;
+	--avelix-radius-medium: 12px;
+	--avelix-radius-large: 14px;
+
+	--avelix-border-width-small: 1px;
+	--avelix-border-width-medium: 2px;
+	--avelix-border-width-large: 3px;
+
+	/* Light Elevation Shadows */
+	--avelix-box-shadow-small:
+		0px 0px 5px 0px rgb(0 0 0 / 0.02),
+		0px 2px 10px 0px rgb(0 0 0 / 0.06),
+		0px 0px 1px 0px rgb(0 0 0 / 0.3);
+	--avelix-box-shadow-medium:
+		0px 0px 15px 0px rgb(0 0 0 / 0.03),
+		0px 2px 30px 0px rgb(0 0 0 / 0.08),
+		0px 0px 1px 0px rgb(0 0 0 / 0.3);
+	--avelix-box-shadow-large:
+		0px 0px 30px 0px rgb(0 0 0 / 0.04),
+		0px 30px 60px 0px rgb(0 0 0 / 0.12),
+		0px 0px 1px 0px rgb(0 0 0 / 0.3);
+}

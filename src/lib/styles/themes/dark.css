@@ -1,0 +1,120 @@
+.dark,
+[data-theme='dark'] {
+	color-scheme: dark;
+
+	/* Base Canvas & Text (AvelixUI Pitch Black Signature) */
+	--avelix-background: #000000;
+	--avelix-foreground: #ecedee;
+	--avelix-divider: rgba(255, 255, 255, 0.15);
+	--avelix-focus: #006fee;
+	--avelix-overlay: #000000;
+
+	/* Layered Surfaces */
+	--avelix-content1: #18181b;
+	--avelix-content1-foreground: #fafafa;
+	--avelix-content2: #27272a;
+	--avelix-content2-foreground: #f4f4f5;
+	--avelix-content3: #3f3f46;
+	--avelix-content3-foreground: #e4e4e7;
+	--avelix-content4: #52525b;
+	--avelix-content4-foreground: #d4d4d8;
+	--avelix-field-background: #27272a;
+
+	/* Default (Inverted Zinc Scale) */
+	--avelix-default-50: #18181b;
+	--avelix-default-100: #27272a;
+	--avelix-default-200: #3f3f46;
+	--avelix-default-300: #52525b;
+	--avelix-default-400: #71717a;
+	--avelix-default-500: #a1a1aa;
+	--avelix-default-600: #d4d4d8;
+	--avelix-default-700: #e4e4e7;
+	--avelix-default-800: #f4f4f5;
+	--avelix-default-900: #fafafa;
+	--avelix-default: #3f3f46;
+	--avelix-default-foreground: #ffffff;
+
+	/* Primary (Inverted Scale) */
+	--avelix-primary-50: #001731;
+	--avelix-primary-100: #002e62;
+	--avelix-primary-200: #004493;
+	--avelix-primary-300: #005bc4;
+	--avelix-primary-400: #006fee;
+	--avelix-primary-500: #338ef7;
+	--avelix-primary-600: #66aaf9;
+	--avelix-primary-700: #99c7fb;
+	--avelix-primary-800: #cce3fd;
+	--avelix-primary-900: #e6f1fe;
+	--avelix-primary: #006fee;
+	--avelix-primary-foreground: #ffffff;
+
+	/* Secondary (Inverted Scale + WCAG Dark Contrast) */
+	--avelix-secondary-50: #180828;
+	--avelix-secondary-100: #301050;
+	--avelix-secondary-200: #481878;
+	--avelix-secondary-300: #6020a0;
+	--avelix-secondary-400: #7828c8;
+	--avelix-secondary-500: #9353d3;
+	--avelix-secondary-600: #ae7ede;
+	--avelix-secondary-700: #c9a9e9;
+	--avelix-secondary-800: #e4d4f4;
+	--avelix-secondary-900: #f2eafa;
+	--avelix-secondary: #9353d3;
+	--avelix-secondary-foreground: #ffffff;
+
+	/* Success (Inverted Scale) */
+	--avelix-success-50: #052814;
+	--avelix-success-100: #095028;
+	--avelix-success-200: #0e793c;
+	--avelix-success-300: #12a150;
+	--avelix-success-400: #17c964;
+	--avelix-success-500: #45d483;
+	--avelix-success-600: #74dfa2;
+	--avelix-success-700: #a2e9c1;
+	--avelix-success-800: #d1f4e0;
+	--avelix-success-900: #e8faf0;
+	--avelix-success: #17c964;
+	--avelix-success-foreground: #000000;
+
+	/* Warning (Inverted Scale) */
+	--avelix-warning-50: #312107;
+	--avelix-warning-100: #62420e;
+	--avelix-warning-200: #936316;
+	--avelix-warning-300: #c4841d;
+	--avelix-warning-400: #f5a524;
+	--avelix-warning-500: #f7b750;
+	--avelix-warning-600: #f9c97c;
+	--avelix-warning-700: #fbdba7;
+	--avelix-warning-800: #fdedd3;
+	--avelix-warning-900: #fefce8;
+	--avelix-warning: #f5a524;
+	--avelix-warning-foreground: #000000;
+
+	/* Danger (Inverted Scale) */
+	--avelix-danger-50: #310413;
+	--avelix-danger-100: #610726;
+	--avelix-danger-200: #920b3a;
+	--avelix-danger-300: #c20e4d;
+	--avelix-danger-400: #f31260;
+	--avelix-danger-500: #f54180;
+	--avelix-danger-600: #f871a0;
+	--avelix-danger-700: #faa0bf;
+	--avelix-danger-800: #fdd0df;
+	--avelix-danger-900: #fee7ef;
+	--avelix-danger: #f31260;
+	--avelix-danger-foreground: #ffffff;
+
+	/* Dark Elevation Shadows (inset translucent highlight border) */
+	--avelix-box-shadow-small:
+		0px 0px 5px 0px rgb(0 0 0 / 0.05),
+		0px 2px 10px 0px rgb(0 0 0 / 0.2),
+		inset 0px 0px 1px 0px rgb(255 255 255 / 0.15);
+	--avelix-box-shadow-medium:
+		0px 0px 15px 0px rgb(0 0 0 / 0.06),
+		0px 2px 30px 0px rgb(0 0 0 / 0.22),
+		inset 0px 0px 1px 0px rgb(255 255 255 / 0.15);
+	--avelix-box-shadow-large:
+		0px 0px 30px 0px rgb(0 0 0 / 0.07),
+		0px 30px 60px 0px rgb(0 0 0 / 0.26),
+		inset 0px 0px 1px 0px rgb(255 255 255 / 0.15);
+}

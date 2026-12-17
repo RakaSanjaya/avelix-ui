@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "avelix-ui": {
+      "command": "node",
+      "args": ["d:/ui-library-svelte-avelix/mcp/server.mjs"]
+    }
+  }
+}

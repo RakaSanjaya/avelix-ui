@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="%sveltekit.assets%/avelix-logo.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<title>AvelixUI Svelte — Component Library</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Geist:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+		/>
+		<script>
+			(function(){try{var s=localStorage.getItem('avelix-theme')||'system';var r=s==='system'?(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):s;var el=document.documentElement;el.classList.remove('light','dark');el.classList.add(r);el.setAttribute('data-theme',r);el.style.colorScheme=r;var fm={'inter':"'Inter', ui-sans-serif, system-ui, sans-serif",'geist':"'Geist', ui-sans-serif, system-ui, sans-serif",'plus-jakarta-sans':"'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif",'dm-sans':"'DM Sans', ui-sans-serif, system-ui, sans-serif",'manrope':"'Manrope', ui-sans-serif, system-ui, sans-serif"};var f=localStorage.getItem('avelix-font')||'inter';if(fm[f]){el.style.setProperty('--avelix-font-sans',fm[f]);el.setAttribute('data-font',f);}}catch(e){}})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

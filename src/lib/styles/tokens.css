@@ -1,0 +1,146 @@
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+	/* Base & Surfaces */
+	--color-background: var(--avelix-background);
+	--color-foreground: var(--avelix-foreground);
+	--color-divider: var(--avelix-divider);
+	--color-focus: var(--avelix-focus);
+	--color-overlay: var(--avelix-overlay);
+
+	--color-content1: var(--avelix-content1);
+	--color-content1-foreground: var(--avelix-content1-foreground);
+	--color-content2: var(--avelix-content2);
+	--color-content2-foreground: var(--avelix-content2-foreground);
+	--color-content3: var(--avelix-content3);
+	--color-content3-foreground: var(--avelix-content3-foreground);
+	--color-content4: var(--avelix-content4);
+	--color-content4-foreground: var(--avelix-content4-foreground);
+
+	/* AvelixUI v3 Surface / Accent / Field Aliases */
+	--color-surface: var(--avelix-content1);
+	--color-surface-foreground: var(--avelix-content1-foreground);
+	--color-accent: var(--avelix-primary);
+	--color-accent-foreground: var(--avelix-primary-foreground);
+	--color-field-background: var(--avelix-field-background);
+
+	/* Default Scale */
+	--color-default: var(--avelix-default);
+	--color-default-foreground: var(--avelix-default-foreground);
+	--color-default-50: var(--avelix-default-50);
+	--color-default-100: var(--avelix-default-100);
+	--color-default-200: var(--avelix-default-200);
+	--color-default-300: var(--avelix-default-300);
+	--color-default-400: var(--avelix-default-400);
+	--color-default-500: var(--avelix-default-500);
+	--color-default-600: var(--avelix-default-600);
+	--color-default-700: var(--avelix-default-700);
+	--color-default-800: var(--avelix-default-800);
+	--color-default-900: var(--avelix-default-900);
+
+	/* Primary Scale */
+	--color-primary: var(--avelix-primary);
+	--color-primary-foreground: var(--avelix-primary-foreground);
+	--color-primary-50: var(--avelix-primary-50);
+	--color-primary-100: var(--avelix-primary-100);
+	--color-primary-200: var(--avelix-primary-200);
+	--color-primary-300: var(--avelix-primary-300);
+	--color-primary-400: var(--avelix-primary-400);
+	--color-primary-500: var(--avelix-primary-500);
+	--color-primary-600: var(--avelix-primary-600);
+	--color-primary-700: var(--avelix-primary-700);
+	--color-primary-800: var(--avelix-primary-800);
+	--color-primary-900: var(--avelix-primary-900);
+
+	/* Secondary Scale */
+	--color-secondary: var(--avelix-secondary);
+	--color-secondary-foreground: var(--avelix-secondary-foreground);
+	--color-secondary-50: var(--avelix-secondary-50);
+	--color-secondary-100: var(--avelix-secondary-100);
+	--color-secondary-200: var(--avelix-secondary-200);
+	--color-secondary-300: var(--avelix-secondary-300);
+	--color-secondary-400: var(--avelix-secondary-400);
+	--color-secondary-500: var(--avelix-secondary-500);
+	--color-secondary-600: var(--avelix-secondary-600);
+	--color-secondary-700: var(--avelix-secondary-700);
+	--color-secondary-800: var(--avelix-secondary-800);
+	--color-secondary-900: var(--avelix-secondary-900);
+
+	/* Success Scale */
+	--color-success: var(--avelix-success);
+	--color-success-foreground: var(--avelix-success-foreground);
+	--color-success-50: var(--avelix-success-50);
+	--color-success-100: var(--avelix-success-100);
+	--color-success-200: var(--avelix-success-200);
+	--color-success-300: var(--avelix-success-300);
+	--color-success-400: var(--avelix-success-400);
+	--color-success-500: var(--avelix-success-500);
+	--color-success-600: var(--avelix-success-600);
+	--color-success-700: var(--avelix-success-700);
+	--color-success-800: var(--avelix-success-800);
+	--color-success-900: var(--avelix-success-900);
+
+	/* Warning Scale */
+	--color-warning: var(--avelix-warning);
+	--color-warning-foreground: var(--avelix-warning-foreground);
+	--color-warning-50: var(--avelix-warning-50);
+	--color-warning-100: var(--avelix-warning-100);
+	--color-warning-200: var(--avelix-warning-200);
+	--color-warning-300: var(--avelix-warning-300);
+	--color-warning-400: var(--avelix-warning-400);
+	--color-warning-500: var(--avelix-warning-500);
+	--color-warning-600: var(--avelix-warning-600);
+	--color-warning-700: var(--avelix-warning-700);
+	--color-warning-800: var(--avelix-warning-800);
+	--color-warning-900: var(--avelix-warning-900);
+
+	/* Danger Scale */
+	--color-danger: var(--avelix-danger);
+	--color-danger-foreground: var(--avelix-danger-foreground);
+	--color-danger-50: var(--avelix-danger-50);
+	--color-danger-100: var(--avelix-danger-100);
+	--color-danger-200: var(--avelix-danger-200);
+	--color-danger-300: var(--avelix-danger-300);
+	--color-danger-400: var(--avelix-danger-400);
+	--color-danger-500: var(--avelix-danger-500);
+	--color-danger-600: var(--avelix-danger-600);
+	--color-danger-700: var(--avelix-danger-700);
+	--color-danger-800: var(--avelix-danger-800);
+	--color-danger-900: var(--avelix-danger-900);
+
+	/* Layout & Radii */
+	--spacing-unit: var(--avelix-spacing-unit);
+	--radius-small: var(--avelix-radius-small);
+	--radius-medium: var(--avelix-radius-medium);
+	--radius-large: var(--avelix-radius-large);
+
+	/* Border Widths */
+	--border-width-small: var(--avelix-border-width-small);
+	--border-width-medium: var(--avelix-border-width-medium);
+	--border-width-large: var(--avelix-border-width-large);
+
+	/* Box Shadows */
+	--shadow-small: var(--avelix-box-shadow-small);
+	--shadow-medium: var(--avelix-box-shadow-medium);
+	--shadow-large: var(--avelix-box-shadow-large);
+
+	/* Opacities */
+	--opacity-disabled: var(--avelix-disabled-opacity);
+	--opacity-hover: var(--avelix-hover-opacity);
+
+	/* Typography */
+	--font-sans: var(--avelix-font-sans, 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif);
+	--font-mono: var(--avelix-font-mono, 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace);
+	--text-tiny: 0.75rem;
+	--text-tiny--line-height: 1rem;
+	--text-small: 0.875rem;
+	--text-small--line-height: 1.25rem;
+	--text-medium: 1rem;
+	--text-medium--line-height: 1.5rem;
+	--text-large: 1.125rem;
+	--text-large--line-height: 1.75rem;
+
+	/* Easing */
+	--ease-avelix: cubic-bezier(0.32, 0.72, 0, 1);
+	--ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
